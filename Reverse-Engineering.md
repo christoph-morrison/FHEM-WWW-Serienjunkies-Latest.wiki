@@ -1,7 +1,5 @@
-Get data from serienjunkies.org:
-```
 ## Data Retrieval
-
+```
 curl 'https://serienjunkies.org/api/releases/latest' \
   -H 'authority: serienjunkies.org' \
   -H 'pragma: no-cache' \
