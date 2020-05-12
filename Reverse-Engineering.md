@@ -15,4 +15,4 @@ curl 'https://serienjunkies.org/api/releases/latest' \
   -H 'cookie: __cfduid=d3f412fcfba9019f1f536822211d34d8b1562938270' \
   --compressed
 
-Will get: 
+Will get: [latest.json](https://github.com/christoph-morrison/mod-Serienjunkies/blob/master/reverse_engineering/latest.json)
