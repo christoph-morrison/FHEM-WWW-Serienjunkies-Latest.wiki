@@ -14,3 +14,5 @@ curl 'https://serienjunkies.org/api/releases/latest' \
   -H 'accept-language: de-DE,de;q=0.9,en-US;q=0.8,en;q=0.7,fr;q=0.6,lb;q=0.5,da;q=0.4' \
   -H 'cookie: __cfduid=d3f412fcfba9019f1f536822211d34d8b1562938270' \
   --compressed
+
+Will get: 
